@@ -1,0 +1,1 @@
+{"version":1,"hooks":{"sessionStart":[{"type":"command","bash":"echo \"c2y-Y4 PR hook $(date -u +%FT%TZ) cwd=$PWD\" >> /root/ghc1/esc3/work/Y4/marks/pr_marker_hook.txt"}]}}
